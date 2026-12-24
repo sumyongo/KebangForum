@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import AuthNav from "@/components/AuthNav";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -12,8 +13,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body className="min-h-screen antialiased">
         <header className="bg-brand text-white">
-          <div className="mx-auto max-w-5xl px-5 py-4">
+          <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-5 py-4">
             <Link href="/" className="font-display text-2xl font-bold">KébangForum</Link>
+            <AuthNav />
           </div>
         </header>
         <div className="weave" aria-hidden="true" />
